@@ -1,6 +1,6 @@
 MCQ,Choices,Correct
-What term was coined in 1959 by Arthur Samuel to describe the field of computer gaming and artificial intelligence?,a: Artificial Intelligence | b: Machine Learning | c: Computer Gaming | d: Self-Teaching Computers,b
-"Who published the book 'The Organization of Behavior' in 1949, introducing a theoretical neural structure that influenced machine learning?",a: Arthur Samuel | b: Donald Hebb | c: Walter Pitts | d: Warren McCulloch,b
-In which decade was an experimental 'learning machine' called Cybertron developed by Raytheon Company?,a: 1950s | b: 1960s | c: 1970s | d: 1980s,b
-"According to Tom M. Mitchell, what is the definition of machine learning algorithms based on?","a: Cognitive terms | b: Experience, tasks, and performance measure | c: Supervised learning | d: Unsupervised learning",b
-"Which type of Machine Learning Algorithms focuses on decisions made with respect to some previous, unknown time?",a: Supervised Learning Algorithms | b: Unsupervised Learning Algorithms | c: Reinforcement Learning Algorithms | d: Pattern Recognition Algorithms,c
+What term was coined in 1959 by Arthur Samuel to describe the field of computer gaming and artificial intelligence?,a: Machine Thinking | b: Artificial Intelligence | c: Machine Learning | d: Computer Gaming,c
+"Who published the book 'The Organization of Behavior' in 1949, introducing a theoretical neural structure?",a: Arthur Samuel | b: Donald Hebb | c: Walter Pitts | d: Warren McCulloch,b
+"What type of learning algorithm focuses on decisions that must be made with respect to some previous, unknown time?",a: Supervised Learning Algorithms | b: Unsupervised Learning Algorithms | c: Reinforcement Learning Algorithms | d: Neural Network Algorithms,c
+"According to Tom M. Mitchell, what is the definition of a computer program learning from experience?",a: Improving with experience E | b: Learning from human operators | c: Recognizing patterns | d: Calculating winning chances,a
+What are the objectives of current Unsupervised Learning Algorithms?,"a: Classification and Regression | b: Clustering, Dimensionality Reduction, and Association Rule | c: Decisions based on previous time | d: Recognizing patterns",b
